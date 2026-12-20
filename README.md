@@ -1,3 +1,3 @@
 # Databricks_integration
 
-##Welcome to the Databricks Training
+## Welcome to the Databricks Training
